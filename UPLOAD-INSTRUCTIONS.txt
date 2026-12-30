@@ -1,0 +1,1 @@
+Replace the repository root index.html and styles.css with these versions. Upload assets/janavi-portrait.png into your existing assets/ folder (create the folder if needed). Keep your existing script.js and resume PDF in place. The existing HTML still links to assets/Janavi-Mourya-Resume.pdf.
